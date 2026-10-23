@@ -115,6 +115,9 @@ header {
 
 .header-tools {
   padding: 10px 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
 }
 
 /* ===== CĂUTARE ===== */
@@ -586,13 +589,13 @@ footer strong { color: white; }
    MEDIA QUERIES
    ========================================================= */
 
-/* ===== FUNDAL TELEFON (Imaginea se repetă ca un model / tapet) ===== */
+/* ===== FUNDAL TELEFON ===== */
 @media only screen and (max-width: 599px) {
   body {
     background: 
       linear-gradient(rgba(37, 75, 35, 0.281), rgba(37, 75, 35, 0.24)), 
       url('images/bgpizzatel.jpg') repeat center top;
-    background-size: 320px auto; /* Lățimea la care se repetă imaginea pe orizontală pe ecran îngust */
+    background-size: 320px auto;
     background-attachment: scroll;
   }
 }
@@ -602,7 +605,7 @@ footer strong { color: white; }
   .brand { padding: 36px 0 24px; }
   .brand img { width: 84px; height: 84px; }
   .brand h1 { font-size: 34px; }
-  .header-tools { display: flex; justify-content: flex-end; padding-bottom: 20px; }
+  .header-tools { justify-content: flex-end; }
   .slider-btn { display: flex; }
   .mobile-actions { display: none; }
   #scrollTopBtn { bottom: 24px; }
@@ -616,4 +619,55 @@ footer strong { color: white; }
 @media only screen and (min-width: 768px) {
   .brand h1 { font-size: 38px; }
   .menu-section h2 { font-size: 30px; }
+}
+
+/* =========================================================
+   SELECTOR LIMBĂ PERSONALIZAT
+   ========================================================= */
+
+.custom-language-wrapper select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 8px 28px 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  outline: none;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+  
+  /* Săgeată albă personalizată */
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 4 5'%3E%3Cpath fill='%23ffffff' d='M2 0L0 2h4zm0 5L0 3h4z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 8px 10px;
+}
+
+.custom-language-wrapper select:hover,
+.custom-language-wrapper select:focus {
+  background: rgba(255, 255, 255, 0.25);
+  border-color: var(--auriu);
+}
+
+.custom-language-wrapper select option {
+  background: var(--verde);
+  color: white;
+  font-weight: 500;
+}
+
+/* Ascundem absolut toate pop-up-urile și barele Google */
+.skiptranslate iframe,
+.goog-te-banner-frame,
+#goog-gt-tt {
+  display: none !important;
+}
+
+body {
+  top: 0 !important;
 }

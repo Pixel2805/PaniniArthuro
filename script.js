@@ -1,4 +1,3 @@
-
 (function () {
   "use strict";
 
@@ -24,10 +23,6 @@
     const match = (pretText || "").replace(",", ".").match(/[\d.]+/);
     return match ? parseFloat(match[0]) : 0;
   }
-
-  // ---------------------------------------------------------
-  // 1. Randarea meniului din MENU_DATA
-  // ---------------------------------------------------------
 
   const flatIndex = [];
 
@@ -89,7 +84,8 @@
           head.className = "row-head";
 
           const name = document.createElement("span");
-          name.className = "name";
+          // ADAUGAT: clasa notranslate pentru numele produsului
+          name.className = "name notranslate";
           name.textContent = item.name;
           head.appendChild(name);
 
@@ -98,7 +94,8 @@
           head.appendChild(fill);
 
           const price = document.createElement("span");
-          price.className = "price";
+          // ADAUGAT: clasa notranslate pentru pret
+          price.className = "price notranslate";
           price.textContent = item.price;
           head.appendChild(price);
 
@@ -169,10 +166,6 @@
     sections.forEach((s) => observer.observe(s));
   }
 
-  // ---------------------------------------------------------
-  // 2. Căutare
-  // ---------------------------------------------------------
-
   function initCautare() {
     const searchInput = document.getElementById("finalSearch");
     const resultsList = document.getElementById("final-results-list");
@@ -201,7 +194,8 @@
         matches.slice(0, 20).forEach((item) => {
           const div = document.createElement("div");
           div.className = "search-result-item";
-          div.innerHTML = `<span>${item.name}</span><span class="sr-price">${item.price}</span>`;
+          // ADAUGAT: clasa notranslate pentru rezultatele cautarii
+          div.innerHTML = `<span class="notranslate">${item.name}</span><span class="sr-price notranslate">${item.price}</span>`;
           div.addEventListener("click", () => {
             const row = document.querySelector(`.menu-row[data-id="${item.id}"]`);
             if (row) {
@@ -226,10 +220,6 @@
     });
   }
 
-  // ---------------------------------------------------------
-  // 3. Scroll to top
-  // ---------------------------------------------------------
-
   function initScrollTop() {
     const scrollBtn = document.getElementById("scrollTopBtn");
     if (!scrollBtn) return;
@@ -238,10 +228,6 @@
     });
     scrollBtn.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
   }
-
-  // ---------------------------------------------------------
-  // 4. Slider recenzii
-  // ---------------------------------------------------------
 
   function initSliderRecenzii() {
     const track = document.getElementById("reviewsTrack");
@@ -321,33 +307,35 @@
     scheduleNext();
   }
 
-  // ---------------------------------------------------------
-  // 5. Program deschis/închis
-  // ---------------------------------------------------------
-
   function actualizeazaStatusProgram() {
-  const acum = new Date();
-  const oraCurenta = acum.getHours() + acum.getMinutes() / 60;
-  const statusElem = document.getElementById("status-program");
-  if (!statusElem) return;
+    const acum = new Date();
+    const ziua = acum.getDay(); // 0 = Duminică, 1 = Luni, ..., 6 = Sâmbătă
+    const oraCurenta = acum.getHours() + acum.getMinutes() / 60;
+    const statusElem = document.getElementById("status-program");
+    if (!statusElem) return;
 
-  const oraDeschidere = 8;
-  const orarInchidere = 22.5; // 22:30
+    const oraDeschidere = 8; // 08:00
+    
+    // Setăm orarul implicit pentru Vineri, Sâmbătă și Duminică
+    let orarInchidere = 22; 
+    let afisajInchidere = "22:00";
 
-  const esteDeschis = oraCurenta >= oraDeschidere && oraCurenta < orarInchidere;
+    // Modificăm orarul dacă ziua este între Luni (1) și Joi (4)
+    if (ziua >= 1 && ziua <= 4) {
+      orarInchidere = 21;
+      afisajInchidere = "21:00";
+    }
 
-  const mesaj = esteDeschis
-    ? "Deschis acum (până la 22:30)"
-    : "Închis acum (deschidem la 08:00)";
+    const esteDeschis = oraCurenta >= oraDeschidere && oraCurenta < orarInchidere;
 
-  statusElem.innerHTML = esteDeschis
-    ? `<span style="color:#2ecc71;font-size:16px;">●</span> <span style="color:white;">${mesaj}</span>`
-    : `<span style="color:#e74c3c;font-size:16px;">●</span> <span style="color:#dcdcdc;">${mesaj}</span>`;
-}
+    const mesaj = esteDeschis
+      ? `Deschis acum (până la ${afisajInchidere})`
+      : "Închis acum (deschidem la 08:00)";
 
-  // ---------------------------------------------------------
-  // Inițializare
-  // ---------------------------------------------------------
+    statusElem.innerHTML = esteDeschis
+      ? `<span style="color:#2ecc71;font-size:16px;">●</span> <span style="color:white;">${mesaj}</span>`
+      : `<span style="color:#e74c3c;font-size:16px;">●</span> <span style="color:#dcdcdc;">${mesaj}</span>`;
+  }
 
   document.addEventListener("DOMContentLoaded", () => {
     randeazaMeniul();
@@ -364,8 +352,6 @@
 window.addEventListener('load', () => {
   const mapContainer = document.getElementById('map-container');
   if (mapContainer) {
-    // Aici inserezi iframe-ul hărții pentru a te asigura 
-    // că se randează imediat ce resursele paginii sunt gata.
     mapContainer.innerHTML = `
       <iframe 
         src="https://www.google.com/maps?q=Panini+da+Arthuro,+Hîncești,+Republica+Moldova&output=embed" 

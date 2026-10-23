@@ -55,7 +55,7 @@
       <div class="brand">
         <img src="images/logo.png" alt="Panini da Arthuro - logo">
         <div>
-          <h1>Panini da Arthuro</h1>
+          <h1 class="notranslate">Panini da Arthuro</h1>
           <p class="lead">Panini, pizza și paste, proaspete — ingrediente italiene, gust autentic.</p>
           <div id="status-program" aria-live="polite"></div>
         </div>
@@ -69,6 +69,19 @@
           </div>
           <div id="final-results-list" class="search-results"></div>
         </div>
+        
+        <!-- Dropdown-ul personalizat -->
+        <!-- Dropdown-ul personalizat -->
+        <div class="custom-language-wrapper">
+          <select id="custom-lang-select" class="notranslate" onchange="translatePage(this.value)">
+            <option value="ro">RO</option>
+            <option value="en">EN</option>
+            <option value="ru">RU</option>
+          </select>
+        </div>
+
+        <!-- Widget-ul Google ascuns complet -->
+        <div id="google_translate_element" style="display: none;"></div>
       </div>
     </div>
 
@@ -107,7 +120,8 @@
       <h2>Contact și program</h2>
       <p><strong>Adresă:</strong> Strada Chișinăului 10, Hîncești, Republica Moldova</p>
       <p><strong>Telefon:</strong> +373 78242489</p>
-      <p><strong>Program:</strong> Luni - Duminică, 08:00 – 22:30</p>
+      <p><strong>Program:</strong> Luni - Joi, 08:00 – 21:00</p>
+      <p>Vineri - Sâmbătă - Duminică, 08:00 – 22:00</p>
       <a href="https://www.instagram.com/paninidaarthuro/" class="btn" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.facebook.com/profile.php?id=61575091597043" class="btn" target="_blank" rel="noopener">Facebook</a>
       <a href="https://www.tiktok.com/@panini.da.arthuro" class="btn" target="_blank" rel="noopener">TikTok</a>
@@ -223,7 +237,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>© <strong>Panini da Arthuro</strong> — Designed by Antonin.</div>
+      <div>© <strong class="notranslate">Panini da Arthuro</strong> — Designed by Antonin.</div>
       <div>Designer site — balanantonin8@gmail.com</div>
     </div>
   </footer>
@@ -235,5 +249,24 @@
     <a href="https://www.instagram.com/paninidaarthuro/" target="_blank" rel="noopener" class="action-item"><span class="icon" aria-hidden="true">📸</span> Insta</a>
   </div>
 
+  <!-- Script pentru Google Translate Custom -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'ro',
+        includedLanguages: 'ro,en,ru',
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+
+    function translatePage(lang) {
+      var teCombo = document.querySelector(".goog-te-combo");
+      if (teCombo) {
+        teCombo.value = lang;
+        teCombo.dispatchEvent(new Event("change"));
+      }
+    }
+  </script>
+  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
