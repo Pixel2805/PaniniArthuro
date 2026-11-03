@@ -9,6 +9,7 @@ const MENU_DATA = [
           {
             "name": "Pizza Arthuro",
             "details": [
+              "600 gr.",
               "Diavola, Prosciutto i Funghi, Quatro Formaggi, Salami, Carbonara, Mortadella.",
               "Alergeni: 1, 3, 7, 8"
             ],
@@ -455,19 +456,19 @@ const MENU_DATA = [
         "items": [
           {
             "name": "Salată Bresaola",
-            "details": ["Crutoane, verdeață mix, parmezan, sosul casei, roșii cherry, Bresaola (carne de vita)."],
+            "details": ["350 gr.","Crutoane, verdeață mix, parmezan, sosul casei, roșii cherry, Bresaola (carne de vita)."],
             "price": "140 Lei",
             "img": "images/salatabresaola.jpg"
           },
           {
             "name": "Salată Prosciutto Parma",
-            "details": ["Crutoane, verdeață mix, parmezan, sosul casei, roșii cherry, Prosciutto di Parma."],
+            "details": ["350 gr.","Crutoane, verdeață mix, parmezan, sosul casei, roșii cherry, Prosciutto di Parma."],
             "price": "130 Lei",
             "img": "images/salataparma.jpg"
           },
           {
             "name": "Salată Cotto",
-            "details": ["Crutoane, verdeață mix, parmezan, sosul casei, roșii cherry, Prosciutto Cotto."],
+            "details": ["350 gr.","Crutoane, verdeață mix, parmezan, sosul casei, roșii cherry, Prosciutto Cotto."],
             "price": "120 Lei",
             "img": "images/salatacotto.jpg"
           },
