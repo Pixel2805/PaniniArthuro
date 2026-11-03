@@ -7,9 +7,20 @@ const MENU_DATA = [
         "heading": null,
         "items": [
           {
+            "name": "Pizza Arthuro",
+            "details": [
+              "Diavola, Prosciutto i Funghi, Quatro Formaggi, Salami, Carbonara, Mortadella.",
+              "Alergeni: 1, 3, 7, 8"
+            ],
+            "price": "199 Lei",
+            "img": null
+          },
+          {
             "name": "Pizza Casei",
             "details": [
-              "Sos de roșii, mascarpone, prosciutto Parma, parmezan, rucola."
+              "440 gr.",
+              "Sos de roșii, mascarpone, prosciutto Parma, parmezan, rucola.",
+              "Alergeni: 1, 7"
             ],
             "price": "185 Lei",
             "img": null
@@ -17,7 +28,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Quatro Staggioni",
             "details": [
-              "Pizza Mortadella, Pizza Diavola, Pizza Siciliană, Pizza Carbonara."
+              "490 gr.",
+              "Pizza Mortadella, Pizza Diavola, Pizza Siciliană, Pizza Carbonara.",
+              "Alergeni: 1, 7"
             ],
             "price": "190 Lei",
             "img": null
@@ -25,7 +38,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Mortadella",
             "details": [
-              "Sos alb, mozzarella, mortadella , sos pesto, roșii uscate în ulei."
+              "600 gr.",
+              "Sos alb, mozzarella, mortadella , sos pesto, roșii uscate în ulei.",
+              "Alergeni: 1, 7, 8"
             ],
             "price": "185 Lei",
             "img": null
@@ -33,7 +48,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Gorgonzola e Pere",
             "details": [
-              "Mozzarella, gorgonzola, pere, nuci."
+              "450 gr.",
+              "Mozzarella, gorgonzola, pere, nuci.",
+              "Alergeni: 1, 7, 8"
             ],
             "price": "160 Lei",
             "img": null
@@ -41,7 +58,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Petrocub",
             "details": [
-              "Sos de roșii, mozzarella, șold de pui, măsline kalamata, cremă de brânză."
+              "500 gr.",
+              "Sos de roșii, mozzarella, șold de pui, măsline kalamata, cremă de brânză.",
+              "Alergeni: 1, 7"
             ],
             "price": "150 Lei",
             "img": null
@@ -49,7 +68,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Prosciutto i Funghi",
             "details": [
-              "Sos de roșii, mozzarella, prosciutto cotto, ciuperci."
+              "500 gr.",
+              "Sos de roșii, mozzarella, prosciutto cotto, ciuperci.",
+              "Alergeni: 1, 7"
             ],
             "price": "155 Lei",
             "img": null
@@ -57,15 +78,19 @@ const MENU_DATA = [
           {
             "name": "Pizza Salsiccia e Funghi",
             "details": [
-              "Sos de roșii, mozzarella, tocătură porc-vită, ciuperci."
+              "500 gr.",
+              "Sos de roșii, mozzarella, tocătură porc-vită, ciuperci.",
+              "Alergeni: 1, 7"
             ],
             "price": "160 Lei",
             "img": null
           },
           {
-            "name": "Pizza Capriciossa",
+            "name": "Pizza Capricciosa",
             "details": [
-              "Sos de roșii, mozzarella, prosciutto cotto, măsline, anghinare, ciuperci."
+              "600 gr.",
+              "Sos de roșii, mozzarella, prosciutto cotto, măsline, anghinare, ciuperci.",
+              "Alergeni: 1, 7"
             ],
             "price": "158 Lei",
             "img": null
@@ -73,7 +98,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Diavola",
             "details": [
-              "Sos de roșii, mozzarella, salam picant."
+              "450 gr.",
+              "Sos de roșii, mozzarella, salam picant.",
+              "Alergeni: 1, 7"
             ],
             "price": "150 Lei",
             "img": null
@@ -81,7 +108,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Salami",
             "details": [
-              "Sos de roșii, mozzarella, salam măturat, salam Milano, Prosciutto Cotto."
+              "490 gr.",
+              "Sos de roșii, mozzarella, salam măturat, salam Milano, Prosciutto Cotto.",
+              "Alergeni: 1, 7"
             ],
             "price": "170 Lei",
             "img": null
@@ -89,7 +118,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Bufalina",
             "details": [
-              "Sos de roșii, mozzarella de bivoliță, rucola, roșii cherry."
+              "450 gr.",
+              "Sos de roșii, mozzarella de bivoliță, rucola, roșii cherry.",
+              "Alergeni: 1, 7"
             ],
             "price": "170 Lei",
             "img": null
@@ -97,7 +128,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Quatro Formaggi",
             "details": [
-              "Sos alb, cașcaval brie, gorgonzola, parmezan, pecorino."
+              "450 gr.",
+              "Sos alb, cașcaval brie, gorgonzola, parmezan, pecorino.",
+              "Alergeni: 1, 7"
             ],
             "price": "175 Lei",
             "img": null
@@ -105,7 +138,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Vegetariană",
             "details": [
-              "Sos de roșii, mozzarella, dovlecel, vânătă coaptă, ardei kapia."
+              "500 gr.",
+              "Sos de roșii, mozzarella, dovlecel, vânătă coaptă, ardei kapia.",
+              "Alergeni: 1, 7"
             ],
             "price": "155 Lei",
             "img": null
@@ -113,7 +148,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Siciliana",
             "details": [
-              "Sos de roșii, mozzarella, acchiughe, capere, măsline, oregano."
+              "400 gr.",
+              "Sos de roșii, mozzarella, acchiughe, capere, măsline, oregano.",
+              "Alergeni: 1, 4, 7"
             ],
             "price": "155 Lei",
             "img": null
@@ -121,7 +158,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Marinara",
             "details": [
-              "Sos de roșii, usturoi, oregano, ulei de măsline."
+              "400 gr.",
+              "Sos de roșii, usturoi, oregano, ulei de măsline.",
+              "Alergeni: 1"
             ],
             "price": "140 Lei",
             "img": null
@@ -129,7 +168,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Margheritta",
             "details": [
-              "Sos de roșii, mozzarella."
+              "400 gr.",
+              "Sos de roșii, mozzarella.",
+              "Alergeni: 1, 7"
             ],
             "price": "135 Lei",
             "img": null
@@ -137,7 +178,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Panceta e Granna",
             "details": [
-              "Mozzarella, Pancetta, Parmezan."
+              "500 gr.",
+              "Mozzarella, Pancetta, Parmezan.",
+              "Alergeni: 1, 7"
             ],
             "price": "160 Lei",
             "img": null
@@ -145,7 +188,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Tonno",
             "details": [
-              "Sos de roșii, mozzarella, ton, ceapă roșie, măsline."
+              "450 gr.",
+              "Sos de roșii, mozzarella, ton, ceapă roșie, măsline.",
+              "Alergeni: 1, 4, 7"
             ],
             "price": "160 Lei",
             "img": null
@@ -153,7 +198,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Kids",
             "details": [
-              "Sos de roșii, mozzarella."
+              "400 gr.",
+              "Sos de roșii, mozzarella.",
+              "Alergeni: 1, 7"
             ],
             "price": "135 Lei",
             "img": null
@@ -161,7 +208,9 @@ const MENU_DATA = [
           {
             "name": "Pizza Carbonara",
             "details": [
-              "Sos de roșii, Mozzarella, Panceta, Parmezan, Sos carbonara."
+              "550 gr.",
+              "Sos de roșii, Mozzarella, Panceta, Parmezan, Sos carbonara.",
+              "Alergeni: 1, 3, 7"
             ],
             "price": "170 Lei",
             "img": null
@@ -169,21 +218,62 @@ const MENU_DATA = [
           {
             "name": "Pizza Nutella",
             "details": [
-              "Nutella, Sos ciocolată , Zahăr pudră."
+              "400 gr.",
+              "Nutella, Sos ciocolată , Zahăr pudră.",
+              "Alergeni: 1, 6, 7, 8"
             ],
             "price": "135 Lei",
             "img": null
           },
+          
           {
-            "name": "Foccacia Rosso",
-            "details": [],
+            "name": "Pizza Porchetta",
+            "details": [
+              "550 gr.",
+              "Porchetta, cartofi copți, sos de roșii, mozzarella, gorgonzola.",
+              "Alergeni: 1, 7"
+            ],
+            "price": "140 Lei",
+            "img": null
+          },
+          
+          {
+            "name": "Pizza Mortadella e Burrata",
+            "details": [
+              "500 gr.",
+              "Mortadella, Burrata, Pesto cu fistic, roșii uscate în ulei.",
+              "Alergeni: 1, 5, 7, 8"
+            ],
+            "price": "170 Lei",
+            "img": null
+          },
+
+          {
+            "name": "Focaccia Rosso",
+            "details": [
+              "300 gr.",
+              "Alergeni: 1"
+            ],
             "price": "75 Lei",
             "img": null
           },
           {
-            "name": "Foccacia Bianca",
-            "details": [],
+            "name": "Focaccia Bianca",
+            "details": [
+              "260 gr.",
+              "Alergeni: 1, 7"
+            ],
             "price": "60 Lei",
+            "img": null
+          },
+          {
+            "name": "Calzone",
+            "details": [
+              "450 gr.",
+              "Mozzarella, sos de roșii, Prosciutto Cotto, ciuperci.",
+              "Alergeni: 1, 7"
+            ],
+            "price": "130 Lei",
             "img": null
           }
         ]
@@ -201,7 +291,8 @@ const MENU_DATA = [
             "name": "Pasta Carbonara",
             "details": [
               "320 gr.",
-              "Spaghetti, Guancialle, Parmigianno, Gălbenuș de ou pasteurizat."
+              "Spaghetti, Guancialle, Parmigianno, Gălbenuș de ou pasteurizat.",
+              "Alergeni: 1, 3, 7"
             ],
             "price": "149 Lei",
             "img": null
@@ -210,7 +301,8 @@ const MENU_DATA = [
             "name": "Pasta Bolognese",
             "details": [
               "320 gr.",
-              "Spaghetti, Sos Bolognese, Parmigianno."
+              "Spaghetti, Sos Bolognese, Parmigianno.",
+              "Alergeni: 1, 7"
             ],
             "price": "139 Lei",
             "img": null
@@ -219,7 +311,8 @@ const MENU_DATA = [
             "name": "Pasta Amatriciana",
             "details": [
               "320 gr.",
-              "Spaghetti, Sos de Roșii, Guancialle, Ceapă, Parmigianno."
+              "Spaghetti, Sos de Roșii, Guancialle, Ceapă, Parmigianno.",
+              "Alergeni: 1, 7"
             ],
             "price": "140 Lei",
             "img": null
@@ -228,7 +321,8 @@ const MENU_DATA = [
             "name": "Pasta Prosciutto",
             "details": [
               "320 gr.",
-              "Spaghetti, Prosciutto Cotto, Ciuperci, Frișcă, Parmezan."
+              "Spaghetti, Prosciutto Cotto, Ciuperci, Frișcă, Parmezan.",
+              "Alergeni: 1, 7"
             ],
             "price": "145 Lei",
             "img": null
@@ -237,7 +331,8 @@ const MENU_DATA = [
             "name": "Pasta Pomodoro",
             "details": [
               "290 gr.",
-              "Spaghetti, salsa pomodoro, parmezan."
+              "Spaghetti, salsa pomodoro, parmezan.",
+              "Alergeni: 1, 7"
             ],
             "price": "119 Lei",
             "img": null
@@ -246,7 +341,8 @@ const MENU_DATA = [
             "name": "Pasta cu Creveți",
             "details": [
               "320 gr.",
-              "Spaghetti, Creveți, Salsa pomodoro, Parmezan."
+              "Spaghetti, Creveți, Salsa pomodoro, Parmezan.",
+              "Alergeni: 1, 2, 7"
             ],
             "price": "160 Lei",
             "img": null
@@ -255,7 +351,8 @@ const MENU_DATA = [
             "name": "Pasta cu Fructe de Mare",
             "details": [
               "290 gr.",
-              "Spaghetti, Mix de fructe de mare, Sos de roșii, Usturoi, Pătrunjel"
+              "Spaghetti, Mix de fructe de mare, Sos de roșii, Usturoi, Pătrunjel",
+              "Alergeni: 1, 2, 4, 14"
             ],
             "price": "190 Lei",
             "img": null
@@ -264,9 +361,20 @@ const MENU_DATA = [
             "name": "Pasta Quatro Formaggi",
             "details": [
               "320 gr.",
-              "Spaghetti, Gorgonzola, Brie, Parmezan, Primo Sale, Frișcă."
+              "Spaghetti, Gorgonzola, Brie, Parmezan, Primo Sale, Frișcă.",
+              "Alergeni: 1, 7"
             ],
             "price": "160 Lei",
+            "img": null
+          },
+          {
+            "name": "Lasagna",
+            "details": [
+              "350 gr.",
+              "Ragu Bolognese, Sos Bechamel, foi de paste, Parmezan.",
+              "Alergeni: 1, 7, 9"
+            ],
+            "price": "130 Lei",
             "img": null
           }
         ]
@@ -283,7 +391,8 @@ const MENU_DATA = [
           {
             "name": "Panini Crispy",
             "details": [
-              "Pui Crispy, sos Napoli, Mozzarella, Pesto, Verdeață."
+              "Pui Crispy, sos Napoli, Mozzarella, Pesto, Verdeață.",
+              "Alergeni: 1, 3, 7"
             ],
             "price": "120 Lei",
             "img": "images/paninicrispy.jpg",
@@ -291,7 +400,8 @@ const MENU_DATA = [
           {
             "name": "Panini Parma",
             "details": [
-              "Prosciutto Parma-24 luni , cremă de brânză, sos pesto, verdeață."
+              "Prosciutto Parma-24 luni , cremă de brânză, sos pesto, verdeață.",
+              "Alergeni: 1, 7"
             ],
             "price": "130 Lei",
             "img": "images/paniniparma.jpg",
@@ -299,7 +409,8 @@ const MENU_DATA = [
           {
             "name": "Panini Milano",
             "details": [
-              "Salam Milano, cremă de brânză, sos pesto, verdeață."
+              "Salam Milano, cremă de brânză, sos pesto, verdeață.",
+              "Alergeni: 1, 7"
             ],
             "price": "120 Lei",
             "img": "images/paninimilano.jpg",
@@ -307,7 +418,8 @@ const MENU_DATA = [
           {
             "name": "Panini Bologna",
             "details": [
-              "Mortadella Bologna, cremă de brânză, sos pesto, roșii uscate în ulei."
+              "Mortadella Bologna, cremă de brânză, sos pesto, roșii uscate în ulei.",
+              "Alergeni: 1, 7"
             ],
             "price": "125 Lei",
             "img": "images/paninibologna.jpg",
@@ -315,7 +427,8 @@ const MENU_DATA = [
           {
             "name": "Panini Hînceşti",
             "details": [
-              "Prosciutto Cotto, cremă de brânză, sos pesto, verdeață."
+              "Prosciutto Cotto, cremă de brânză, sos pesto, verdeață.",
+              "Alergeni: 1, 7"
             ],
             "price": "120 Lei",
             "img": "images/paninihincesti.jpg",
@@ -323,7 +436,8 @@ const MENU_DATA = [
           {
             "name": "Panini Picante",
             "details": [
-              "Salam Picant, cremă de brânză, sos pesto, roșii uscate în ulei."
+              "Salam Picant, cremă de brânză, sos pesto, roșii uscate în ulei.",
+              "Alergeni: 1, 7"
             ],
             "price": "120 Lei",
             "img": "images/paninipicante.jpg",
@@ -462,27 +576,27 @@ const MENU_DATA = [
             "img": null
           },
           {
-            "name": "Ceai Natural Cătină 400 ml",
+            "name": "Ceai Natural Cătină 250 ml",
             "details": [
               "1L - 70 lei"
             ],
-            "price": "40 Lei",
+            "price": "30 Lei",
             "img": "images/ceaicatina.jpg"
           },
           {
-            "name": "Ceai Natural Fructe de Pădure 400 ml",
+            "name": "Ceai Natural Fructe de Pădure 250 ml",
             "details": [
               "1L - 70 lei"
             ],
-            "price": "40 Lei",
+            "price": "30 Lei",
             "img": "images/ceaifructedepadure.jpg"
           },
           {
-            "name": "Ceai Natural Aloe Vera 400 ml",
+            "name": "Ceai Natural Aloe Vera 250 ml",
             "details": [
               "1L - 70 lei"
             ],
-            "price": "40 Lei",
+            "price": "30 Lei",
             "img": "images/ceaialoe.jpg"
           },
           {
@@ -593,8 +707,7 @@ const MENU_DATA = [
           {
             "name": "Mai Thai",
             "details": [
-              "White Rum, Black Rum, suc ananas, lămâie.",
-              "White Rum, Black Rum, suc ananas, lămâie"
+              "White Rum, Black Rum, suc ananas, lămâie."
             ],
             "price": "140 Lei",
             "img": null
@@ -621,16 +734,7 @@ const MENU_DATA = [
         "heading": "Cocktailurile Casei",
         "items": [
           {
-            "name": "Bere Draft",
-            "details": [
-              "Pilsner Urquell",
-              "330 ml. - 50 Lei"
-            ],
-            "price": "50 Lei",
-            "img": null
-          },
-          {
-            "name": "Prosecco Draft",
+            "name": "Prosecco Glass",
             "details": [
               "200 ml. - 70 Lei"
             ],
@@ -648,7 +752,7 @@ const MENU_DATA = [
           {
             "name": "Italian Amante",
             "details": [
-              "Vodka, zmeură, lămâie, albuș  pasteurizat."
+              "Vodka, zmeură, lămâie, albuș pasteurizat."
             ],
             "price": "130 Lei",
             "img": null
@@ -893,7 +997,6 @@ const MENU_DATA = [
       }
     ]
   },
-
   {
     "id": "produse-italiene",
     "title": "Produse Italiene",

@@ -9,6 +9,7 @@
     bauturi: "Băuturi",
     "produse-italiene": "Produse Italiene",
     "alte-produse": "Alte Produse",
+    alergeni: "Alergeni",
     locatie: "Locație",
     contact: "Contact",
     recenzii: "Recenzii",
@@ -84,7 +85,6 @@
           head.className = "row-head";
 
           const name = document.createElement("span");
-          // ADAUGAT: clasa notranslate pentru numele produsului
           name.className = "name notranslate";
           name.textContent = item.name;
           head.appendChild(name);
@@ -94,7 +94,6 @@
           head.appendChild(fill);
 
           const price = document.createElement("span");
-          // ADAUGAT: clasa notranslate pentru pret
           price.className = "price notranslate";
           price.textContent = item.price;
           head.appendChild(price);
@@ -124,7 +123,7 @@
   function randeazaNavigarea() {
     const scroller = document.getElementById("categoryNavScroller");
     if (!scroller) return;
-    const staticSections = ["locatie", "contact", "recenzii", "feedback"];
+    const staticSections = ["alergeni", "locatie", "contact", "recenzii", "feedback"];
     const ids = MENU_DATA.map((s) => s.id).concat(staticSections);
 
     ids.forEach((id) => {
@@ -194,7 +193,6 @@
         matches.slice(0, 20).forEach((item) => {
           const div = document.createElement("div");
           div.className = "search-result-item";
-          // ADAUGAT: clasa notranslate pentru rezultatele cautarii
           div.innerHTML = `<span class="notranslate">${item.name}</span><span class="sr-price notranslate">${item.price}</span>`;
           div.addEventListener("click", () => {
             const row = document.querySelector(`.menu-row[data-id="${item.id}"]`);
