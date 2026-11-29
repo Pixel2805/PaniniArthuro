@@ -289,6 +289,16 @@ const MENU_DATA = [
         "heading": null,
         "items": [
           {
+            "name": "Pasta il forma Parmigianno",
+            "details": [
+              "280 gr.",
+              "Pastă frescă, unt, parmezan.",
+              "Alergeni: 1, 7"
+            ],
+            "price": "130 Lei",
+            "img": null
+          },
+          {
             "name": "Pasta Carbonara",
             "details": [
               "320 gr.",
@@ -483,6 +493,13 @@ const MENU_DATA = [
       {
         "heading": null,
         "items": [
+          
+          {
+            "name": "Cheescake Rafaello",
+            "details": [],
+            "price": "80 Lei",
+            "img": null
+          },
           {
             "name": "Tiramisu de casă",
             "details": [],
