@@ -2,6 +2,7 @@
   "use strict";
 
   const CATEGORY_LABELS = {
+    "mic-dejun": "Mic Dejun",
     pizza: "Pizza",
     paste: "Paste",
     meniu: "Panini",
@@ -40,6 +41,21 @@
       const h2 = document.createElement("h2");
       h2.textContent = section.title;
       sectionEl.appendChild(h2);
+      if (section.note) {
+        const note = document.createElement("p");
+        note.className = "section-note";
+        note.textContent = section.note;
+        sectionEl.appendChild(note);
+      }
+
+      if (section.image) {
+        const sectionImg = document.createElement("img");
+        sectionImg.className = "section-banner-img";
+        sectionImg.src = section.image;
+        sectionImg.alt = section.title;
+        sectionImg.loading = "lazy";
+        sectionEl.appendChild(sectionImg);
+      }
 
       section.groups.forEach((group, gIdx) => {
         if (group.heading) {

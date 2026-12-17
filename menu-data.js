@@ -1,7 +1,36 @@
 const MENU_DATA = [
   {
+    "id": "mic-dejun",
+    "title": "Mic Dejun",
+    "note": "Disponibil până la ora 12:00.",
+    "image": "images/mic-dejun.jpg",
+    "groups": [
+      {
+        "heading": null,
+        "items": [
+          {
+            "name": "Omletă italiană",
+            "details": [
+              "Ou, brânză brie, parmigianno, roșii cherry, mix de salată."
+            ],
+            "price": "95 Lei",
+            "img": "images/mic-dejun1.jpg"
+          },
+          {
+            "name": "Ochiuri cu cartofi",
+            "details": [
+              "Ou, bacon, brânză feta, usturoi."
+            ],
+            "price": "95 Lei",
+            "img": "images/mic-dejun2.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "pizza",
-    "title": "Pizza - 33 cm",
+    "title": "Pizza",
     "groups": [
       {
         "heading": null,

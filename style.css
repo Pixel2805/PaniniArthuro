@@ -733,3 +733,28 @@ footer strong { color: white; }
 body {
   top: 0 !important;
 }
+/* ===== NOTĂ & BANNER SECȚIUNE (ex: Mic Dejun) ===== */
+
+.section-note {
+  color: #fffdf8;
+  font-size: 14px;
+  font-style: italic;
+  margin: 0 auto 16px;
+  max-width: 600px;
+  background: rgba(0, 0, 0, 0.35);
+  padding: 8px 18px;
+  border-radius: 20px;
+  display: table;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.section-banner-img {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  height: auto;
+  margin: 0 auto 24px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-subtle);
+}
